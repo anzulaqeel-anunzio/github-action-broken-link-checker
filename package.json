@@ -1,0 +1,22 @@
+{
+    "name": "broken-link-checker-action",
+    "version": "1.0.0",
+    "description": "GitHub Action to check for broken links",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "github-action",
+        "link-checker",
+        "markdown"
+    ],
+    "author": "Anzul Aqeel",
+    "license": "MIT",
+    "dependencies": {
+        "@actions/core": "^1.10.0",
+        "@actions/github": "^5.1.1",
+        "markdown-link-check": "^3.11.0",
+        "glob": "^8.1.0"
+    }
+}

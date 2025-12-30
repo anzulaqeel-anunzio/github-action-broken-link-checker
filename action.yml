@@ -1,0 +1,21 @@
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
+
+name: 'Broken Link Checker'
+description: 'Checks for broken links in your repository files.'
+author: 'Anzul Aqeel'
+inputs:
+  path:
+    description: 'Path or pattern to scan'
+    required: false
+    default: '.'
+  config:
+    description: 'Path to configuration file'
+    required: false
+runs:
+  using: 'node16'
+  main: 'index.js'
+branding:
+  icon: 'link'
+  color: 'red'
+
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
